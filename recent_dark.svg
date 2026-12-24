@@ -9,19 +9,19 @@ text, tspan {white-space: pre;}
 <text x="25" y="40" fill="#c9d1d9"><tspan class="key">bahattin@duran</tspan>:<tspan class="value">~</tspan>$ tail ~/AppStore/releases</text>
 <text x="524" y="40" fill="#c9d1d9"><tspan class="key">bahattin@duran</tspan>:<tspan class="value">~</tspan>$ tail illustrarch.com/feed</text>
 <text x="25" y="70" fill="#c9d1d9">
-<tspan x="25" y="70"><tspan class="muted">12-20  </tspan><tspan class="value">Vetrail</tspan><tspan class="cc"> .................................. </tspan><tspan class="key">v1.0</tspan></tspan>
-<tspan x="25" y="92"><tspan class="muted">12-16  </tspan><tspan class="value">Vaxcard</tspan><tspan class="cc"> .................................. </tspan><tspan class="key">v1.0</tspan></tspan>
-<tspan x="25" y="114"><tspan class="muted">12-14  </tspan><tspan class="value">Tally</tspan><tspan class="cc"> .................................... </tspan><tspan class="key">v1.0</tspan></tspan>
-<tspan x="25" y="136"><tspan class="muted">12-02  </tspan><tspan class="value">Revpulse</tspan><tspan class="cc"> ................................. </tspan><tspan class="key">v1.0</tspan></tspan>
-<tspan x="25" y="158"><tspan class="muted">11-23  </tspan><tspan class="value">RenDeploy</tspan><tspan class="cc"> ............................... </tspan><tspan class="key">v1.20</tspan></tspan>
-<tspan x="25" y="180"><tspan class="muted">11-19  </tspan><tspan class="value">LoveLog</tspan><tspan class="cc"> .................................. </tspan><tspan class="key">v1.1</tspan></tspan>
+<tspan x="25" y="70"><tspan class="muted">12-24  </tspan><tspan class="value">AquaLog</tspan><tspan class="cc"> ................................ </tspan><tspan class="key">v1.4.1</tspan></tspan>
+<tspan x="25" y="92"><tspan class="muted">12-24  </tspan><tspan class="value">SupaLog</tspan><tspan class="cc"> ................................ </tspan><tspan class="key">v1.4.2</tspan></tspan>
+<tspan x="25" y="114"><tspan class="muted">12-24  </tspan><tspan class="value">Subly</tspan><tspan class="cc"> .................................. </tspan><tspan class="key">v1.7.1</tspan></tspan>
+<tspan x="25" y="136"><tspan class="muted">12-24  </tspan><tspan class="value">StepLog</tspan><tspan class="cc"> ................................ </tspan><tspan class="key">v1.6.1</tspan></tspan>
+<tspan x="25" y="158"><tspan class="muted">12-24  </tspan><tspan class="value">Filtr</tspan><tspan class="cc"> .................................. </tspan><tspan class="key">v1.5.1</tspan></tspan>
+<tspan x="25" y="180"><tspan class="muted">12-24  </tspan><tspan class="value">Shopping List</tspan><tspan class="cc"> ......................... </tspan><tspan class="key">v1.15.6</tspan></tspan>
 </text>
 <text x="524" y="70" fill="#c9d1d9">
-<tspan x="524" y="70"><tspan class="muted">12-23  </tspan><tspan class="value">The Displaced City Phase II by Peidong Yang, M…</tspan></tspan>
-<tspan x="524" y="92"><tspan class="muted">12-22  </tspan><tspan class="value">Fire Damages Jean Nouvel’s Award-Winning La Qu…</tspan></tspan>
-<tspan x="524" y="114"><tspan class="muted">12-22  </tspan><tspan class="value">Mersch Energy Plant by Alleva Enzio Architectes</tspan></tspan>
-<tspan x="524" y="136"><tspan class="muted">12-22  </tspan><tspan class="value">Concepts Launches Facade Details Object Pack b…</tspan></tspan>
-<tspan x="524" y="158"><tspan class="muted">12-22  </tspan><tspan class="value">Mendel Square by CH+K</tspan></tspan>
-<tspan x="524" y="180"><tspan class="muted">12-21  </tspan><tspan class="value">Renderings Show a Proposed Promenade Behind th…</tspan></tspan>
+<tspan x="524" y="70"><tspan class="muted">12-24  </tspan><tspan class="value">Spark by Studioninedots</tspan></tspan>
+<tspan x="524" y="92"><tspan class="muted">12-23  </tspan><tspan class="value">Birmingham and Berkeley Walk Away From the Lad…</tspan></tspan>
+<tspan x="524" y="114"><tspan class="muted">12-23  </tspan><tspan class="value">Gülhane Fuat Sezgin Library by KOOP Architects</tspan></tspan>
+<tspan x="524" y="136"><tspan class="muted">12-23  </tspan><tspan class="value">Inspirational Stories #22: Studio RAP</tspan></tspan>
+<tspan x="524" y="158"><tspan class="muted">12-23  </tspan><tspan class="value">The Displaced City Phase II by Peidong Yang, M…</tspan></tspan>
+<tspan x="524" y="180"><tspan class="muted">12-22  </tspan><tspan class="value">Fire Damages Jean Nouvel’s Award-Winning La Qu…</tspan></tspan>
 </text>
 </svg>
